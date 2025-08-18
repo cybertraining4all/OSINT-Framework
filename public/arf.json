@@ -2496,6 +2496,11 @@
       "type": "folder",
       "children": [
       {
+        "name": "Ask FM",
+        "type": "url",
+        "url": "https://ask.fm/%3Cusername%3E"
+      },
+      {
         "name": "Myspace",
         "type": "url",
         "url": "https://myspace.com/"
@@ -2509,6 +2514,11 @@
         "name": "TheHoodUp (NSFW)",
         "type": "url",
         "url": "http://thehoodup.com/board/"
+      },
+      {
+        "name": "Share Secret Feedback (M)",
+        "type": "url",
+        "url": "https://secreto.site/en/%3Cuser_id%3E"
       },
       {
         "name": "BlackPlanet.com - Member Find",
@@ -2539,6 +2549,11 @@
         "name": "VK",
         "type": "url",
         "url": "https://vk.com/"
+      },
+      {
+        "name": "Tiktok (M)",
+        "type": "url",
+        "url": "https://www.tiktok.com/@%3Cusername%3E"
       },
       {
         "name": "Delicious",
@@ -2890,6 +2905,16 @@
       "name": "Tinder (R)",
       "type": "url",
       "url": "https://tinder.com/"
+    },
+    {
+      "name": "Bumble (R)",
+      "type": "url",
+      "url": "https://bumble.com/"
+    },
+    {
+      "name": "Tantan (R)",
+      "type": "url",
+      "url": "https://tantanapp.com/"
     },
     {
       "name": "Wamba.com",
